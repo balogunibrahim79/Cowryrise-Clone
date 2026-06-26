@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COWRYWISE</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- <div class="navbar">
+        <p>Join the wealthy generation. <strong><a href="https://cowrywise.com/wealthy-generation">Click
+                    here</a></strong></p>
+    </div> -->
+    <nav>
+        <div id="nav">
+            <svg xmlns="http://www.w3.org/2000/svg" width="152" height="29" fill="none" viewBox="0 0 152 29">
+                <g fill="#0067F5" clip-path="url(#clip0_10311_7421)">
+                    <path
+                        d="M14 .5H6.154l-.015.027L5.056 2.5H14c6.625 0 12 5.372 12 12s-5.373 12-12 12-12-5.373-12-12c0-1.254.196-2.5.582-3.692h2.29A9.846 9.846 0 1 0 14 4.655H3.873l-1.097 2H14a7.845 7.845 0 1 1-6.923 4.152h2.595a5.689 5.689 0 1 0 4.328-2H1.593l-1.097 2A14.025 14.025 0 0 0 0 14.5c0 7.732 6.268 14 14 14s14-6.268 14-14-6.268-14-14-14Zm0 10.308a3.693 3.693 0 1 1 0 7.385 3.693 3.693 0 0 1 0-7.385Zm20.154 3.988c0-3.89 2.61-6.622 6.523-6.622 2.412 0 4.381 1.058 5.415 2.83l-2.264 1.6c-.714-1.132-1.797-1.673-3.077-1.673-2.116 0-3.52 1.503-3.52 3.865 0 2.338 1.403 3.864 3.52 3.864 1.28 0 2.363-.566 3.077-1.699l2.264 1.6c-1.034 1.798-3.003 2.832-5.415 2.832-3.914 0-6.523-2.733-6.523-6.597Zm12.364 0c0-3.644 2.585-6.622 6.597-6.622 4.037 0 6.597 2.978 6.597 6.622 0 3.619-2.561 6.597-6.597 6.597-4.01 0-6.597-2.979-6.597-6.597Zm10.117 0c0-2.29-1.354-3.89-3.52-3.89s-3.52 1.6-3.52 3.89c0 2.264 1.354 3.864 3.52 3.864s3.52-1.6 3.52-3.864Zm22.789-6.279-3.842 12.53H72.34l-2.715-8.837-2.74 8.837h-3.248l-3.82-12.53h2.98l2.596 9.034 2.787-9.034h2.883l2.788 9.034 2.57-9.034h3.004Zm42.198 0-3.845 12.53h-3.243l-2.715-8.837-2.74 8.837h-3.241l-3.82-12.527h2.979l2.595 9.034 2.785-9.037h2.883l2.788 9.034 2.571-9.034h3.003Zm-33.21-.047v2.805a9.215 9.215 0 0 0-1.379-.123c-2.19 0-3.347 1.108-3.347 3.717v6.18h-3.002V8.517h2.95v2.094c.617-1.452 1.97-2.314 3.693-2.314.37-.007.736.051 1.085.172Zm12.459.047v11.274c0 4.21-2.338 6.523-6.474 6.523-2.141 0-4.11-.64-5.293-1.747l1.355-2.191c1.057.835 2.436 1.255 3.766 1.255 2.314 0 3.692-1.304 3.692-3.841v-1.08c-.713 1.378-2.24 2.214-4.086 2.214-2.659 0-4.332-1.673-4.332-4.726v-7.68h3.003v6.917c0 1.92.788 2.757 2.363 2.757 1.821 0 3.028-1.107 3.028-2.93V8.518h2.978Zm21.541-3.962c0-1.083.763-1.87 1.92-1.87 1.132 0 1.893.787 1.893 1.87 0 1.084-.763 1.871-1.893 1.871-1.157 0-1.92-.788-1.92-1.87Zm.419 3.963h3.003v12.53h-3.003V8.518Zm4.514 10.487 1.625-1.896c.984 1.083 2.511 1.723 4.111 1.723 1.427 0 2.215-.541 2.215-1.329 0-.665-.493-1.083-1.748-1.378l-2.043-.468c-2.609-.615-3.717-1.822-3.717-3.545 0-2.314 1.92-3.938 5.17-3.938 2.215 0 4.061.762 5.144 1.994l-1.6 1.944c-1.083-.935-2.314-1.378-3.619-1.378-1.403 0-2.092.517-2.092 1.28 0 .59.418.96 1.748 1.255l2.166.517c2.633.591 3.594 1.797 3.594 3.52 0 2.486-1.921 4.087-5.243 4.087-2.486 0-4.578-.936-5.711-2.388Zm24.291-3.324h-9.331c.32 2.02 1.649 3.102 3.692 3.102 1.403 0 2.585-.517 3.496-1.576l1.797 1.773c-1.182 1.526-3.077 2.413-5.391 2.413-3.988 0-6.647-2.61-6.647-6.548 0-3.89 2.561-6.671 6.352-6.671 3.643 0 6.104 2.535 6.104 6.35 0 .387-.025.774-.072 1.158Zm-9.331-2.042h6.403c-.148-1.846-1.281-2.855-3.077-2.855-1.848 0-3.005 1.058-3.326 2.855Z">
+                    </path>
+                </g>
+                <defs>
+                    <clipPath id="clip0_10311_7421">
+                        <path fill="#fff" d="M0 .5h151.709v28H0z"></path>
+                    </clipPath>
+                </defs>
+            </svg>
+            <ul>
+                <li>Personal</li>
+                <li>Business</li>
+                <li>Developer</li>
+                <li>Learn</li>
+            </ul>
+        </div>
+        <div id="login">
+            <a href="https://my.cowrywise.com/login">Log in</a>
+            <a href="https://my.cowrywise.com/signup"><button>Sign up for free</button></a>
+        </div>
+    </nav>
+
+    <div class="hero-section">
+        <img src="cowrywise.jpg" alt="">
+        <div class="hero-text">
+            <h1>Watch your money do more</h1>
+            <p>One app. All your savings and investment needs. Trusted by individuals, HNIs, and corporates.</p>
+            <a href="https://my.cowrywise.com/signup"><button>Start building wealth</button></a>
+        </div>
+    </div>
+
+
+    <div class="section1">
+        <div>
+            <h2>How would you like to grow?</h2>
+        </div>
+        <div>
+            <p>
+                All your wealth-building tools, finally in one app. Save automatically for the things you care about and
+                grow your wealth the smart way.
+            </p>
+        </div>
+        <div>
+            <a href="https://my.cowrywise.com/signup"><button>Start now</button></a>
+        </div>
+    </div>
+
+    <div class="card-holder">
+        <div class="card-one">
+            <a href="https://cowrywise.com/save">
+                <img src="home-product-savings.webp" alt="">
+        </div>
+        <div class="save">
+            <h6><a href="https://cowrywise.com/save">Savings ></a></h6>
+        </div>
+        <div class="savings">
+            <img id="svg"  src="download (3).svg" alt="">
+            <p>Automate savings for your important goals, from simple milestones to big dreams and earn steady returns
+            </p>
+        </div>
+        </a>
+
+
+        <div class="card-one">
+            <a href="https://cowrywise.com/mutual-funds">
+                <img src="home-product-mutual-funds.webp" alt="">
+        </div>
+        <div class="mutual">
+            <h6><a href="https://cowrywise.com/mutual-funds">Mutual Funds ></a></h6>
+        </div>
+        <div class="mutuals">
+            <img id="svg"  src="download (2).svg" alt="">
+            <p>Smart returns without guesswork. Our mutual funds handle it, letting you focus on your goals.
+            </p>
+        </div>
+        </a>
+
+
+        <div class="card-one">
+            <a href="https://cowrywise.com/stocks">
+                <img src="home-product-stocks.webp" alt="">
+        </div>
+        <div class="stock">
+            <h6><a href="https://cowrywise.com/save">Stocks ></a></h6>
+        </div>
+        <div class="stocks">
+            <img id="svg" src="download (1).svg" alt="">
+            <p>Co-own Nigeria's top companies, from market leaders to newcomers and grow with them.
+            </p>
+        </div>
+        </a>
+    </div>
+
+    <div class="section2">
+        <div>
+            <h2>Built on trust.
+                Backed by results.</h2>
+        </div>
+        <div>
+            <p>
+                We handle money the way it should be, <b>responsibly</b> . We're regulated by the SEC and built for
+                transparency. No hidden tricks, no risky plays, just access to assets designed to grow your wealth the
+                right way.
+            </p>
+        </div>
+        <div>
+            <a href="https://my.cowrywise.com/signup"><button>Start investing</button></a>
+        </div>
+    </div>
+
+    <div class="card-holder2">
+        <div id="card-one">
+            <img src="cowrywise-app-screen-home-2025-removebg-preview.png" alt="">
+        </div>
+        <div class="card-holder3">
+            <div id="card-two">
+                <div>
+                    <h5>Grow with clarity, <br>
+                        <span>not confusion.</span>
+                    </h5>
+                    <p>
+                        What's better than watching your money grow in real time? Tracking your investments, savings,
+                        and returns without the guesswork.
+                    </p>
+                </div>
+            </div>
+
+            <div id="card-three">
+                <img src="girl-face-model.webp" alt="">
+            </div>
+        </div>
+        <div class="flowers">
+            <img src="flowers.webp" alt="">
+        </div>
+    </div><br><br>
+
+    <a id="security" href="https://cowrywise.com/security">Our approach to security & regulation </a>
+
+    <h2 id="name">You name it, we've figured it out.</h2>
+    <marquee behavior="" direction="">
+        <section class="section3">
+
+            <div>
+                <a href="https://my.cowrywise.com/signup">
+
+                    <div id="stocks">
+                        <span>
+                            <p>"</p>
+                        </span>
+                        <h4>
+                            Invest in stocks
+                        </h4>
+                    </div>
+                </a>
+            </div>
+            <div>
+                <a href="https://my.cowrywise.com/signup">
+
+                    <div id="stocks">
+                        <span>
+                            <p>"</p>
+                        </span>
+                        <h4>
+                            Automate and build <br> my savings
+                        </h4>
+                    </div>
+                </a>
+            </div>
+            <div>
+                <a href="https://my.cowrywise.com/signup">
+
+                    <div id="stocks">
+                        <span>
+                            <p>"</p>
+                        </span>
+                        <h4>
+                            Invest in mutual <br> funds easily
+                        </h4>
+                    </div>
+                </a>
+            </div>
+            <div>
+                <a href="https://my.cowrywise.com/signup">
+
+                    <div id="stocks">
+                        <span>
+                            <p>"</p>
+                        </span>
+                        <h4>
+                            Invest my business <br> cash
+                        </h4>
+                    </div>
+                </a>
+            </div>
+            <div>
+                <a href="https://my.cowrywise.com/signup">
+
+                    <div id="stocks">
+                        <span>
+                            <p>"</p>
+                        </span>
+                        <h4>
+                            Get better returns <br> on my money
+                        </h4>
+                    </div>
+                </a>
+            </div>
+            <div>
+                <a href="https://my.cowrywise.com/signup">
+
+                    <div id="stocks">
+                        <span>
+                            <p>"</p>
+                        </span>
+                        <h4>
+                            Access Naira & <br> USD investments
+                        </h4>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </marquee>
+    <div id="money">
+        <div class="section4">
+            <div>
+                <h2>Time really is money</h2>
+            </div>
+            <div>
+                <p><strong>Sometimes the best time to invest was yesterday. The next best? Today.</strong> See how your
+                    money could’ve grown in hindsight and why waiting costs more than you think.</p>
+            </div>
+            <div>
+                <a href="https://my.cowrywise.com/signup"><button>Start investing</button></a>
+            </div>
+        </div>
+
+        <div class="earnings">
+            <div class="section5">
+                <div id="invest">
+                    <span>If you invested <select name="" id="">
+                            <option value="every month">every month</option>
+                            <option value="just once">just once</option>
+                            <option value="every week">every week</option>
+                        </select>
+                        <select name="" id="">
+                            <option value="3 years ago">3 years ago</option>
+                            <option value="last year">last year</option>
+                            <option value="5 years ago">5 years ago</option>
+                        </select>
+                    </span>
+                </div>
+                <div id="currency">
+                    <input type="text" placeholder="100,000">
+                    <div><select name="" id="">
+                            <option value="Naira">Naira</option>
+                            <option value="Dollar">Dollar</option>
+                        </select></div>
+                </div>
+            </div>
+
+            <div class="section6">
+                <div id="today">
+                    <p>Today, you'd have</p>
+                    <span>₦ 0</span>
+                </div>
+                <div id="returns">
+                    <p>..earned returns on Cowrywise</p>
+                    <span>₦ 0
+                    </span>
+                </div>
+            </div>
+            <div class="section7">
+                <div id="bank">
+                    <p>..earned with your bank</p>
+                    <span>₦ 0</span>
+                </div>
+            </div>
+        </div>
+        <p id="estimate"> Estimations are based on the average performance of conservative mutual funds on Cowrywise
+            from 2019. Calculation excludes processing fees.</p>
+    </div>
+
+    <div class="section8">
+        <div>
+            <h2>
+                Millions of customers can't be wrong
+            </h2>
+        </div>
+        <div>
+            <p>
+                Your goals are personal. That's why over two million Nigerians trust Cowrywise to help them grow, their
+                way.
+            </p>
+        </div>
+    </div>
+
+    <div class="section9">
+        <div class="video-card">
+            <video class="hover-video" muted loop preload="none" poster="moyosoluwa.jpg">
+                <source src="moyosoluwa.mp4" type="video/mp4">
+            </video>
+            <div class="video-info">
+                <h6>"It impacted my finances positively."</h6>
+                <span>Moyosoluwa / customer since '21</span>
+            </div>
+        </div>
+        <div class="video-card">
+            <video class="hover-video" muted loop preload="none" poster="conscience.jpg">
+                <source src="conscience.mp4" type="video/mp4">
+            </video>
+            <div class="video-info">
+                <h6>"Makes my money work for me"</h6>
+            <span>Conscience / customer since '20</span>
+            </div>   
+        </div>
+
+        <div class="video-card">
+            <video class="hover-video" muted loop preload="none" poster="funmilola.jpg">
+                <source src="funmilola.mp4" type="video/mp4">
+            </video>
+            <div class="video-info">
+                <h6>"Helped improve my saving habits"</h6>
+            <span>Funmilola / customer since '20</span>
+            </div>
+        </div>
+
+        <div class="video-card">
+            <video class="hover-video" muted loop preload="none" poster="oyindamola.jpg">
+                <source src="oyindamola.mp4" type="video/mp4">
+            </video>
+            <div class="video-info">
+               <h6>"Helped me stay consistent"</h6>
+            <span>Oyindamola / customer since '23</span> 
+            </div>
+            
+        </div>
+        <!-- <img src="videosection.png" alt=""> -->
+
+
+    </div>
+
+    <div class="section10">
+        <h3>Your future won't wait.</h3>
+        <a href="https://my.cowrywise.com/signup">→ Start growing today</a>
+
+    </div>
+
+    <div class="section11">
+        <div>
+            <img src="star.png" alt="">
+            <p>Trusted by millions of Nigerians like you.</p>
+            <a id="app" href="https://cwry.se/app">
+                <img src="playstore.png" alt="">
+                <img src="appstore.png" alt="">
+            </a>
+        </div>
+        <hr id="hr1">
+        <div class="footer">
+            <div>
+                <h6>Company</h6>
+                <ul>
+                    <li><a href="https://cowrywise.com/about">About Us</a></li>
+                    <li><a href="https://cowrywise.com/press">Press</a></li>
+                    <li><a href="https://cowrywise.com/careers">Careers</a></li>
+                    <li><a href="https://ambassadors.cowrywise.com/">Ambassadors</a></li>
+                    <li><a href="https://cowrywise.com/privacy">Privacy</a>
+                    </li>
+                    <li><a href="https://cowrywise.com/terms">Terms</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h6>Product</h6>
+                <ul>
+                    <li><a href="https://cowrywise.com/save">Savings</a></li>
+                    <li><a href="https://cowrywise.com/mutual-funds">Mutual funds</a></li>
+                    <li><a href="https://cowrywise.com/stocks">Stocks</a></li>
+                    <li><a href="https://kids.cowrywise.com/">Kids</a></li>
+                    <li><a href="https://cowrywise.com/embed">Embed API</a>
+                    </li>
+                    <li><a href="https://cowrywise.com/sprout">Sprout</a></li>
+                    <li><a href="https://cowrywise.com/halal">Halal</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h6>Resources</h6>
+                <ul>
+                    <li><a href="https://cowrywise.frontify.com/">Media</a></li>
+                    <li><a href="https://cowrywise.com/security">Security</a></li>
+                    <li><a href="https://cowrywise.com/faq">FAQs</a></li>
+                    <li><a href="https://kids.cowrywise.com/">IMS Policy</a></li>
+                    <li><a href="https://cowrywise.com/complaints">Complaints</a>
+                    </li>
+                    <li><a href="https://cowrywise.com/vulnerability-disclosure">Vulnerability policy</a></li>
+                    <li><a href="https://cowrywise.com/simplified">Simplified</a></li>
+                    <li><a href="https://engineering.cowrywise.com/">Engineering</a></li>
+                    <li><a href="https://learn.cowrywise.com/">Glossary</a></li>
+                    <li><a href="https://cowrywise.com/interest-tool">Estimate Interest</a></li>
+                    <li><a href="https://cowrywise.com/stocks/news">NGX News</a></li>
+                    <li><a href="https://cowrywise.com/blog">Blog</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h6>Contact</h6>
+                <ul>
+                    <li><a href="https://cowrywise.frontify.com/">support@cowrywise.com</a></li>
+                    <li><a href="tel:07000COWRYWISE">07000COWRYWISE</a></li>
+                    <li><a href="https://wa.me/message/TCXFSJS3VKZPD1">Whatsapp</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <hr id="hr2">
+    <!-- <div id="socials">
+        <a id="twitter" href="https://twitter.com/cowrywise"><img src="download (9).svg" alt=""></a>
+        <a id="facebook" href="https://facebook.com/cowrywise"><img src="download (8).svg" alt=""></a>
+        <a id="whatsapp" href="https://wa.me/message/TCXFSJS3VKZPD1"><img src="download (7).svg" alt=""></a>
+        <a id="telegram" href="https://t.me/cowrywise"><img src="download (4).svg" alt=""></a>
+        <a id="instagram" href="https://instagram.com/cowrywise"><img src="download (6).svg" alt=""></a>
+        <a id="youtube" href="https://www.youtube.com/channel/UCRApoo2RnIcX4ocFmKZwYSg"><img src="download (5).svg" alt=""></a>
+
+    </div> -->
+    <div class="address">
+        <p> 5C Reverend Ogunbiyi Street, Ikeja GRA, Lagos Nigeria.</p>
+        <img src="fund.png" alt="">
+    </div>
+    <div class="section12">
+        <p>Cowrywise Financial Technology Limited (“Cowrywise”) is a Fund/Portfolio Manager duly licensed by the
+            Securities and Exchange Commission (SEC) of Nigeria, with License #1940 and its sister company, CFTL Digital
+            Services Limited, is a Digital Sub-Broker duly licensed by the SEC, with License #3005.</p>
+        <p>Our mutual funds are managed by our fund management partners and made available to our clients through our
+            web and mobile applications. The fund manager for each mutual fund is disclosed on every mutual fund’s
+            profile page. Any historical returns or expected returns are hypothetical in nature and may not reflect
+            actual future performance. <a href="https://cowrywise.com/mutual-funds">View full list of available mutual
+                funds on Cowrywise.</a> </p>
+        <p>The content on this website does not constitute a complete description of Cowrywise’s fund management
+            services. By creating a Cowrywise account, you accept Cowrywise’s Terms of Use and Privacy Policy , and by
+            using the stocks feature on Cowrywise, you accept CFTL Digital's <a
+                href="https://cowrywise.com/terms/cftl">Terms of Use</a> and <a
+                href="https://cowrywise.com/privacy/cftl">Privacy Policy</a> .</p>
+        <p>Google Play and the Google Play logo are trademarks of Google LLC. Apple, the Apple logo, and iPhone are
+            trademarks of Apple Inc. registered in the U.S.</p>
+        <p>© 2026 Cowrywise Financial Technology. All rights reserved. RC 1419869. <a
+                href="https://cdn.cowrywise.com/images/license/COWRYWISE-FINANCIAL-TECHNOLOGY-LIMITED-AUDIT-COMPLAINCE-TRUSTMARK.png">NDPC
+                Audited and Compliant</a> .</p>
+    </div>
+</body>
+
+</html>
